@@ -1,0 +1,12 @@
+{
+  "name": "P20-SDC-PILOT",
+  "version": "DRAFT-0.1",
+  "approval_status": "DRAFT_NOT_FOR_PUBLICATION",
+  "scope": {"program": "SYNTHETIC_TEST_ONLY", "audience": "INTERNAL_TEST"},
+  "count": {"suppress_positive_counts_less_than": 5, "true_zero_display": true},
+  "rate": {"rule_status": "AWAIT_CUSTODIAN_POLICY", "publish_rates": false},
+  "percent": {"rule_status": "AWAIT_CUSTODIAN_POLICY", "publish_percentages": false},
+  "disclosure": {"minimum_feasible_range_width": 4, "verify_integer_feasibility": true},
+  "optimization": {"higher_suppression_cost_for_aggregates": true},
+  "publication": {"allow_publication": false, "fail_closed": true}
+}

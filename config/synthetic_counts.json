@@ -1,0 +1,17 @@
+{
+  "cells": [
+    {"id":"A_X","value":18,"cost":2},{"id":"A_Y","value":2,"cost":1},
+    {"id":"A_TOTAL","value":20,"cost":20},
+    {"id":"B_X","value":30,"cost":2},{"id":"B_Y","value":12,"cost":1},
+    {"id":"B_TOTAL","value":42,"cost":20},
+    {"id":"X_TOTAL","value":48,"cost":25},{"id":"Y_TOTAL","value":14,"cost":25},
+    {"id":"GRAND","value":62,"cost":50}
+  ],
+  "equations": [
+    {"A_X":1,"A_Y":1,"A_TOTAL":-1},
+    {"B_X":1,"B_Y":1,"B_TOTAL":-1},
+    {"A_X":1,"B_X":1,"X_TOTAL":-1},
+    {"A_Y":1,"B_Y":1,"Y_TOTAL":-1},
+    {"A_TOTAL":1,"B_TOTAL":1,"GRAND":-1}
+  ]
+}
